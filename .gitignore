@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+
+# Local data storage (optional, but usually good to ignore personal study data)
+study_data.json
